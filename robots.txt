@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lio2k.github.io/planificador-aux-estado/sitemap.xml
