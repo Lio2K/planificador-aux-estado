@@ -1,0 +1,17 @@
+name: Lista de espera del pack de 12 €
+description: Apúntate para saber si sale el pack con los 28 temas desarrollados. No se cobra nada.
+title: "Lista de espera: pack 12 €"
+labels: ["lista-espera"]
+body:
+  - type: markdown
+    attributes:
+      value: "Esta petición es **pública** y muestra tu nombre de usuario de GitHub. No escribas datos personales. Apuntarte no te obliga a nada ni se cobra nada."
+  - type: checkboxes
+    attributes:
+      label: Consentimiento
+      options:
+        - label: "Quiero apuntarme a la lista de espera y entiendo que esta petición es pública (ver política de privacidad)."
+          required: true
+  - type: input
+    attributes:
+      label: "¿Qué tema te cuesta más? (opcional)"
